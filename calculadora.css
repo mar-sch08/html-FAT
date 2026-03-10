@@ -1,0 +1,26 @@
+table {
+  width: 350px;
+  height: 500px;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+td {
+  border: 1px solid #440101;
+  text-align: center;
+}
+
+#display {
+  width: 300px;
+  height: 100px;
+  background: #02882a;
+  text-align: right;
+  padding: 10px;
+  font-size: 24px;
+}
+
+button {
+  width: 70px;
+  height: 70px;
+  font-size: 20px;
+}

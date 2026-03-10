@@ -1,0 +1,12 @@
+table { border-collapse: collapse; }
+td, th {
+  border: 1px solid black;
+  padding: 8px 4px;
+  font-family: Arial;
+  color: blue;
+  background: white;
+  width: 170px;
+}
+.destacar { background: red; color: white; }
+caption { font-size: 18px; font-weight: bold; }
+tr:last-child td { text-align: center; font-size: 12px; }
